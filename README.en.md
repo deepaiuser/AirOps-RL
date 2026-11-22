@@ -36,8 +36,6 @@ Final database-state pass rates on the project's own frozen 150-task evaluation 
 | GRPO Round 2 | 132/150 | 88.0% |
 
 - **Limited training data.** SFT draws from 280 verified dialogues, and each GRPO round uses 100 tasks. More verified and diverse training scenarios could improve coverage of complex workflows and edge cases. That improvement remains to be measured on held-out tasks.
-- **Evaluation settings varied.** The historical runs used different agent policy versions. The table reports observed scores. Isolating the effect of training requires a rerun with a fixed policy, user simulator, decoding configuration, and scorer.
-- **Baggage calculation remains a weakness.** In the final run, 14 of the 18 failed tasks had a mismatch in the last baggage call's `nonfree_baggages` field. Final-state scoring also leaves process quality, such as authorization and quote accuracy, to separate checks.
 
 ## Release scope and usage
 
